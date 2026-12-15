@@ -18,7 +18,7 @@ Description: Brand, website and application funnel for crowdlending platform
 
 ----
 
-Intro: A crowdlending platform with the ambition of a disruptor and the look of a bank. What started as a four-week website sprint became a brand, and then a rethink of what happens after a business clicks "apply".
+Intro: A crowdlending platform with the ambition of a disruptor and the look of an insurance company. What started as a four-week website sprint became a brand, and then a rethink of what happens after a business clicks "apply".
 
 ----
 
