@@ -39,7 +39,7 @@ if($page->featuredimage()->isNotEmpty()) {
 <meta name="author" content="<?= $site->author()->html() ?>" />
 
 <!-- Performance/SEO -->
-<link rel="canonical" href="<?= $site->url() ?>">
+<link rel="canonical" href="<?= $page->url() ?>">
 <meta name="referrer" content="no-referrer-when-downgrade">
 
 <!-- Social share parameters -->
@@ -48,7 +48,7 @@ if($page->featuredimage()->isNotEmpty()) {
 <meta property="og:title" content="<?= $title ?>" />
 <meta property="og:site_name" content="<?= $site->title() ?>" />
 <meta property="og:description" content="<?= $descr ?>" />
-<meta property="og:url" content="<?= $site->url() ?>">
+<meta property="og:url" content="<?= $page->url() ?>">
 <meta property="og:type" content="website">
 
 
