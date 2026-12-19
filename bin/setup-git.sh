@@ -27,8 +27,9 @@ if [ ! -d .git ]; then
   git branch --set-upstream-to=origin/main main
 fi
 
-# Write Kirby license from environment variable (base64 encoded)
-if [ -n "$KIRBY_LICENSE" ]; then
+# Write Kirby license from environment variable (base64 encoded), but only if
+# there is none yet: Kirby updates this file itself when activating or reissuing
+if [ -n "$KIRBY_LICENSE" ] && [ ! -s /data/www/site/config/.license ]; then
   echo "$KIRBY_LICENSE" | base64 -d > /data/www/site/config/.license
   chmod 600 /data/www/site/config/.license
 fi
