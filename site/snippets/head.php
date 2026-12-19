@@ -3,9 +3,8 @@
   <?php snippet('head-metadata', array('page' => $page)) ?>
   
   <?php
-  $theme = $site->theme();
   // sets css & js assets based on ENV
-  $css_asset = 'assets/css/style-' . $theme . '.css';
+  $css_asset = 'assets/css/style-sincere.css';
 
   // checks if not on localhost, then serves assets from CDN
   $js_assets = (c::get('env') !== 'DEV') ? array(

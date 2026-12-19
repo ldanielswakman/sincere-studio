@@ -1,12 +1,14 @@
 <?php
 
-// Set title
-$short_title = r($page->isHomePage(), $site->title()->html(), $page->title()->html() . ' — §');
-$title = r($page->isHomePage(), $site->title()->html(), $page->title()->html() . ' — ' . $site->title()->html());
-if($page->meta_title()->isNotEmpty()) {
-	$title = $page->meta_title()->html();
-	$short_title = $page->meta_title()->html() . ' — §';
+// Set title (used for <title>, og:title and twitter:title)
+if($page->isHomePage()) {
+	// Set in the Panel: Site > Site options > Default SEO title
+	$title = $site->seoTitle()->or($site->title())->value();
+} else {
+	// CV pages can override their page title with a meta title
+	$title = $page->meta_title()->or($page->title())->value() . ' — Sincere Studio';
 }
+$title = esc($title);
 
 // Set description
 $descr = $site->description()->html();
@@ -29,7 +31,7 @@ if($page->featuredimage()->isNotEmpty()) {
 }
 ?>
 
-<title><?= $short_title ?></title>
+<title><?= $title ?></title>
 
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">

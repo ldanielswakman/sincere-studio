@@ -2,10 +2,6 @@ Title: Sincere—Studio
 
 ----
 
-Theme: sincere
-
-----
-
 Title-prefix: §
 
 ----
@@ -23,3 +19,7 @@ Author: L Daniel Swakman
 ----
 
 Keywords: design systems, product design, UX design, UI design, brand identity, web design, front-end design, interaction design, responsive design, startup design, design studio, independent studio, Berlin, automotive UX, navigation UX, design leadership
+
+----
+
+Seotitle: Sincere Studio — Product UX & Design Systems Studio, Berlin

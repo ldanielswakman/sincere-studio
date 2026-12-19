@@ -14,11 +14,7 @@
   }
   ?>
   <a href="<?= $logoTarget ?>" aria-label="Navigate home" class="logo logo--init">
-    <?php if($site->theme() == 'ldaniel') : ?>
-      <?php snippet('svg/logo') ?>
-    <?php elseif($site->theme() == 'sincere') : ?>
-      <?php snippet('svg/logo-sincere') ?>
-    <?php endif ?>
+    <?php snippet('svg/logo-sincere') ?>
   </a>
   
   <?php if(!isset($nav) || $nav !== false) : snippet('nav'); endif; ?>

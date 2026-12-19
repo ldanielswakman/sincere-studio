@@ -50,19 +50,17 @@ tabs:
 		type: tab
 		fields:
 						
-			theme:
-				label: Site theme
-				type: radio
-				default: ldaniel
-				options:
-					ldaniel: ldaniel.eu
-					sincere: Sincere—Studio
-
 			title_prefix:
 				label: Page title prefix
 				type: text
 				default: §
 				help: Appears as the page title
+
+			seoTitle:
+				label: Default SEO title
+				type: text
+				icon: title
+				help: Used as the homepage title in search results and when shared. Leave empty to use the site title.
 				
 			description:
 				type: textarea
