@@ -28,8 +28,17 @@ if [ ! -d .git ]; then
 fi
 
 # Write Kirby license from environment variable (base64 encoded), but only if
-# there is none yet: Kirby updates this file itself when activating or reissuing
-if [ -n "$KIRBY_LICENSE" ] && [ ! -s /data/www/site/config/.license ]; then
-  echo "$KIRBY_LICENSE" | base64 -d > /data/www/site/config/.license
-  chmod 600 /data/www/site/config/.license
+# there is no valid one yet: Kirby updates this file itself when activating or
+# reissuing. A bad value only prints a warning, so it can't fail the deploy.
+LICENSE_FILE=/data/www/site/config/.license
+if [ -n "$KIRBY_LICENSE" ] && ! grep -qs '"signature"' "$LICENSE_FILE"; then
+  LICENSE_TMP=$(mktemp)
+  if printf '%s' "$KIRBY_LICENSE" | base64 -d > "$LICENSE_TMP" 2>/dev/null && grep -q '"signature"' "$LICENSE_TMP"; then
+    cp "$LICENSE_TMP" "$LICENSE_FILE"
+    chmod 600 "$LICENSE_FILE"
+    echo "Kirby license written"
+  else
+    echo "WARNING: KIRBY_LICENSE is not a valid base64 encoded license, skipping"
+  fi
+  rm -f "$LICENSE_TMP"
 fi
