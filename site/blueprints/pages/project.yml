@@ -134,6 +134,7 @@ columns:
             type: text
             icon: magic
             width: 1/2
+          noindex: fields/noindex
 
       files:
         label: Files

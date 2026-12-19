@@ -134,5 +134,7 @@ tabs:
         type: files
         max: 1
         icon: image
+
+      noindex: fields/noindex
   
   files: tabs/files

@@ -27,3 +27,4 @@ sections:
         min: 0
         max: 6
         layout: cardlets
+      noindex: fields/noindex

@@ -9,3 +9,4 @@ fields:
     text:
         label: Text
         type: textarea
+    noindex: fields/noindex

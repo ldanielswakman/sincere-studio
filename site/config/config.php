@@ -81,6 +81,38 @@ c::set('routes', [
       return response::json(['success' => $form->success(), 'errors' => $form->errors(), 'code' => $code]);
     }
   ],
+  // XML sitemap
+  [
+    'pattern' => 'sitemap.xml',
+    'action'  => function() {
+      // All published pages, listed and unlisted (drafts are never included)
+      $pages = site()->index();
+
+      $xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
+      $xml .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
+
+      foreach ($pages as $page) {
+        // Skip the error page and pages with the "noindex" toggle switched on
+        if ($page->isErrorPage() || $page->noindex()->toBool()) continue;
+
+        $xml .= '  <url>' . "\n";
+        $xml .= '    <loc>' . esc($page->url(), 'xml') . '</loc>' . "\n";
+        $xml .= '    <lastmod>' . $page->modified('c') . '</lastmod>' . "\n";
+        $xml .= '  </url>' . "\n";
+      }
+
+      $xml .= '</urlset>' . "\n";
+
+      return new Kirby\Http\Response($xml, 'application/xml');
+    }
+  ],
+  // Old sitemap address
+  [
+    'pattern' => 'sitemap',
+    'action'  => function() {
+      return go('sitemap.xml', 301);
+    }
+  ],
   // Routing for Legacy SEO
   [
     'pattern' => 'work',

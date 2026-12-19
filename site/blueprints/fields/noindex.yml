@@ -1,0 +1,6 @@
+label: Hide from search engines
+type: toggle
+default: false
+text:
+  - "Visible to search engines"
+  - "Hidden: noindex tag, not in sitemap.xml"
