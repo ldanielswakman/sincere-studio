@@ -26,8 +26,8 @@ if($page->meta_description()->isNotEmpty()) {
 $image_url = r($site->meta_image()->isNotEmpty(), $site->meta_image()->toFile()->url());
 if($page->featuredimage()->isNotEmpty()) {
 	$image_url = $page->featuredimage()->toFile()->url();
-} else if($page->cover_image()->isNotEmpty()) {
-	$image_url = $page->cover_image()->toFile()->url();
+} else if($cover = $page->cover_image()->toFile()) {
+	$image_url = $cover->url();
 }
 ?>
 

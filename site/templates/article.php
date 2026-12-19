@@ -2,9 +2,9 @@
 
 <main>
 
-  <?php if($page->cover_image()->isNotEmpty()) : ?>
+  <?php if($cover = $page->cover_image()->toFile()) : ?>
     <section style="min-height: 60vh;">
-      <div class="section__bg-image" style="background-image: url('<?= $page->image($page->cover_image())->url() ?>');"></div>
+      <div class="section__bg-image" style="background-image: url('<?= $cover->url() ?>');"></div>
     </section>
   <?php endif ?>
 

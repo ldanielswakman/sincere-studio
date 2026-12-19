@@ -27,9 +27,9 @@
 
         <div class="row">
           <div class="col-xs-12 col-sm-10 col-lg-8">
-            <h1 class="h1--hero u-mb1"><?= $section->hero()->ktinline() ?></h1>
+            <h1 class="h1--hero u-mb1"><?= $section->hero()->kti() ?></h1>
 
-            <p class="p--hero c-text-subtle"><?= $section->text()->ktinline() ?></p>
+            <p class="p--hero c-text-subtle"><?= $section->text()->kti() ?></p>
 
             <div class="u-mt2">
                 <a href="<?= $pages->find('projects')->url() ?>" class="button u-mr1">see projects</a>

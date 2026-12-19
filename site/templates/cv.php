@@ -8,12 +8,12 @@
         <div class="hero">
           <figure><img src="<?= url('assets/images/avatar-daniel.png') ?>" alt="profile image" /></figure>
           <div>
-            <h1><?= $page->hero_title()->ktinline() ?></h1>
-            <h2><?= $page->hero_subtitle()->ktinline() ?></h2>
+            <h1><?= $page->hero_title()->kti() ?></h1>
+            <h2><?= $page->hero_subtitle()->kti() ?></h2>
           </div>
         </div>
 
-        <p class="tagline"><?= $page->hero_description()->ktinline() ?></p>
+        <p class="tagline"><?= $page->hero_description()->kti() ?></p>
 
         <p><?= $page->hero_description2()->kt() ?></p>
 
@@ -24,8 +24,8 @@
                   <img src="<?= $img->url() ?>" alt="" />
               <?php endif ?>
               <div>
-                <h3><?= $item->title()->ktinline() ?></h3>
-                <p><?= $item->description()->ktinline() ?></p>
+                <h3><?= $item->title()->kti() ?></h3>
+                <p><?= $item->description()->kti() ?></p>
               </div>
             </div>
           <?php endforeach ?>

@@ -63,7 +63,6 @@ columns:
                 wysiwyg: true
                 preview: fields
                 icon: image
-                name: Full-width Image
                 fields:
                   image:
                     label: Image
@@ -97,9 +96,9 @@ columns:
           tags:
             label: Tags
             type: tags
-            options: query
-            query: 
-              fetch: site.find('projects').children.pluck("tags", ",", true)
+            options:
+              type: query
+              query: site.find('projects').children.pluck("tags", ",", true)
               text: "{{ arrayItem.value }}"
               value: "{{ arrayItem.value }}"
           team:

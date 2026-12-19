@@ -28,228 +28,223 @@ Hero-usps:
 
 Work-xp:
 
-- 
+-
   period: 2026-current
   img:
-    - file://p6ufssxpwdbpo1r6
+    - 'file://p6ufssxpwdbpo1r6'
   title: 'Staff Product Designer at (link: https://www.parloa.com/ text: Parloa target:blank)'
   employer: Parloa
-  text: ""
-  url: ""
-  projects: [ ]
-- 
+  text: ''
+  url: ''
+  projects: []
+-
   period: 2025-2026
   img:
-    - file://FDqptwYdQndMlfbh
+    - 'file://FDqptwYdQndMlfbh'
   title: 'Lead UX Designer at (link: https://www.here.com/ text:HERE target: blank)'
-  employer: HERE Technologies
-  text: |
+  employer: 'HERE Technologies'
+  text: |-
     Global location technology platform powering navigation for automotive and enterprise clients. Driving product redesign and design systems evolution within the automotive team, working across engineering and product to shape both UX direction and technical implementation.
     • Leading end-to-end product redesign of the HERE Navigation product — spanning research, discovery, and usability testing
     • Evolving a token-based design system enabling scalable white-label theming across automotive partners, with reach across 500k+ vehicles
     • Shaping design systems architecture in close collaboration with engineering and PM, influencing technical direction and implementation decisions
-  url: ""
-  projects: [ ]
-- 
+  url: ''
+  projects: []
+-
   period: 2020-2024
   img:
-    - file://BHeu9nu6qxwwwqug
+    - 'file://BHeu9nu6qxwwwqug'
   title: '4 years as Head of Design at (link: https://nebenan.de text: nebenan.de target: blank)'
   employer: nebenan.de
-  text: |
+  text: |-
     Germany's largest social network for neighbourhoods, 3–5M users across Europe. Scaled the design function from 2 to 8 designers and embedded design as a strategic driver across product, tech, and brand.
     • Built and led a cross-functional team of 8 from an initial 2, through structured hiring and a deliberate design culture build
     • Architected an accessible Design System adopted across 3 engineering teams — reducing implementation time by 35% and resolving 65% of outstanding accessibility bugs
     • Led a comprehensive product and brand redesign in close collaboration with C-level, unifying expression across product and marketing
-  url: ""
+  url: ''
   projects:
-    - 
-      title: Product Redesign
+    -
+      title: 'Product Redesign'
       image:
-        - file://1vxEOJW9NupNFe9d
+        - 'file://1vxEOJW9NupNFe9d'
       linked: Project
-      linked_project: [ ]
-      linked_url: ""
-    - 
-      title: Brand Redesign
+      linked_project: []
+      linked_url: ''
+    -
+      title: 'Brand Redesign'
       image:
-        - file://Ru3qhDENNP8HQZi9
+        - 'file://Ru3qhDENNP8HQZi9'
       linked: Project
-      linked_project: [ ]
-      linked_url: ""
-    - 
-      title: Landing Page System
+      linked_project: []
+      linked_url: ''
+    -
+      title: 'Landing Page System'
       image:
-        - file://g5TD0XXPFMNxXXTB
+        - 'file://g5TD0XXPFMNxXXTB'
       linked: Project
-      linked_project: [ ]
-      linked_url: ""
-    - 
-      title: Brand Guide
+      linked_project: []
+      linked_url: ''
+    -
+      title: 'Brand Guide'
       image:
-        - file://hFh016EBkeMU9mrH
+        - 'file://hFh016EBkeMU9mrH'
       linked: URL
-      linked_project: [ ]
-      linked_url: https://brand-guide.nebenan.de/
-    - 
-      title: Design System
+      linked_project: []
+      linked_url: 'https://brand-guide.nebenan.de/'
+    -
+      title: 'Design System'
       image:
-        - file://BwODBcYKzwK8RzjT
+        - 'file://BwODBcYKzwK8RzjT'
       linked: Project
-      linked_project: [ ]
-      linked_url: >
-        https://sincere.studio/projects/nebenan-design-system
-- 
+      linked_project: []
+      linked_url: 'https://sincere.studio/projects/nebenan-design-system'
+-
   period: 2016-2025
   img:
-    - file://G51GdVpoA22Pykgk
+    - 'file://G51GdVpoA22Pykgk'
   title: '3 years as Design Director (freelance) at (link: https://sincere.studio/ text:Sincere Studio)'
-  employer: Sincere Studio
-  text: |
+  employer: 'Sincere Studio'
+  text: |-
     Independent design studio helping startups scale through product design, design systems, and brand.
     Ran a parallel independent practice throughout my career, taking on strategic design engagements for early-stage and scaling startups across Europe — including a fractional Head of Design role for Poltio.
     • Delivered end-to-end product design, accessible design systems, and brand identity for clients across fintech, gaming, and social impact
     • Operated at director level across all engagements — owning client relationships, scoping work, and leading delivery independently
     • Clients: Inflight VR, one4good, Gamer One, Poltio, LuxFox
-  url: https://sincere.studio/
+  url: 'https://sincere.studio/'
   projects:
-    - 
+    -
       title: one4good
       image:
-        - file://e42RKKITqwTt0Ef9
+        - 'file://e42RKKITqwTt0Ef9'
       linked: Project
       linked_project:
-        - page://BkOhu0IQ3lZZlVPO
-      linked_url: ""
-    - 
-      title: Gamer One
+        - 'page://BkOhu0IQ3lZZlVPO'
+      linked_url: ''
+    -
+      title: 'Gamer One'
       image:
-        - file://rVZa1ONVBUvxTz7N
+        - 'file://rVZa1ONVBUvxTz7N'
       linked: Project
       linked_project:
-        - page://cH97do6VThp0qptx
-      linked_url: ""
-    - 
+        - 'page://cH97do6VThp0qptx'
+      linked_url: ''
+    -
       title: Poltio
       image:
-        - file://eFBAaCBM4Bu2CGlE
+        - 'file://eFBAaCBM4Bu2CGlE'
       linked: Project
-      linked_project: [ ]
-      linked_url: ""
-    - 
-      title: Inflight VR
+      linked_project: []
+      linked_url: ''
+    -
+      title: 'Inflight VR'
       image:
-        - file://UR17hh8onkxtjmCu
+        - 'file://UR17hh8onkxtjmCu'
       linked: Project
-      linked_project: [ ]
-      linked_url: ""
-    - 
+      linked_project: []
+      linked_url: ''
+    -
       title: LuxFox
       image:
-        - file://2rG0oYMGVrOsXpTU
+        - 'file://2rG0oYMGVrOsXpTU'
       linked: Project
-      linked_project: [ ]
-      linked_url: ""
-- 
+      linked_project: []
+      linked_url: ''
+-
   period: 2014-2017
   img:
-    - file://XoooBlOZxTn1XMBt
-  title: >
-    3 years as Lead Mobile Designer at
-    Paraşüt
+    - 'file://XoooBlOZxTn1XMBt'
+  title: '3 years as Lead Mobile Designer at Paraşüt'
   employer: Paraşüt
-  text: |
+  text: |-
     Fast-growing accounting startup in Istanbul — joined at 10 employees, scaled to 70, acquired by Microgrup in 2017. Named by Wired as one of Europe's 100 Hottest Startups.
     - Initiated and led mobile app design (iOS/Android) from the ground up, owning the full product design lifecycle
     - Built and maintained the web application design system alongside a modular marketing site solution
     - Operated as the design lead through a period of 7x team growth and successful acquisition
-  url: http://www.parasut.com/
+  url: 'http://www.parasut.com/'
   projects:
-    - 
-      title: Paraşüt Mobile App
+    -
+      title: 'Paraşüt Mobile App'
       image:
-        - file://qP0I9rJm7zV5Wbgc
+        - 'file://qP0I9rJm7zV5Wbgc'
       linked: Project
       linked_project:
-        - page://8lHk4kvhyR3rbLl6
-      linked_url: ""
-    - 
-      title: Paraşüt Web
+        - 'page://8lHk4kvhyR3rbLl6'
+      linked_url: ''
+    -
+      title: 'Paraşüt Web'
       image:
-        - file://7ULtSEil98Nrt2Jv
+        - 'file://7ULtSEil98Nrt2Jv'
       linked: none
-      linked_project: [ ]
-      linked_url: ""
-- 
+      linked_project: []
+      linked_url: ''
+-
   period: 2015-2017
   img:
-    - file://ZKaJQw2fOmNLWRkT
+    - 'file://ZKaJQw2fOmNLWRkT'
   title: '2 years as co-founder & designer at Muhit'
   employer: Muhit
   text: 'non-profit platform for urban improvement, design, product & business development'
   url: projects/muhit
   projects:
-    - 
-      title: Muhit Platform
+    -
+      title: 'Muhit Platform'
       image:
-        - file://AEOJvN6ILkdj1iBo
+        - 'file://AEOJvN6ILkdj1iBo'
       linked: Project
-      linked_project: [ ]
-      linked_url: ""
-- 
+      linked_project: []
+      linked_url: ''
+-
   period: 2012-2015
   img:
-    - file://eGr4YobCnlFktE9N
-  title: >
-    3 years as Lead Designer at eLearning
-    startup in Amsterdam
+    - 'file://eGr4YobCnlFktE9N'
+  title: '3 years as Lead Designer at eLearning startup in Amsterdam'
   employer: Oefenweb.nl
-  text: |
+  text: |-
     E-learning startup and University of Amsterdam spin-off, building adaptive learning games for elementary school children — 300k+ daily users.
     - Led and grew a design team of 3, owning the full design function across product, brand, and marketing
     - Initiated and delivered a comprehensive interface overhaul establishing a consistent interaction language across the platform
     - Responsible for brand streamlining and marketing website in parallel with core product work
-  url: http://www.oefenweb.nl
+  url: 'http://www.oefenweb.nl'
   projects:
-    - 
-      title: Game UI Design System
+    -
+      title: 'Game UI Design System'
       image:
-        - file://68UBOg0epxMbWyaM
+        - 'file://68UBOg0epxMbWyaM'
       linked: Project
       linked_project:
-        - page://IdnseyWEz0VlbjQR
-      linked_url: ""
-    - 
+        - 'page://IdnseyWEz0VlbjQR'
+      linked_url: ''
+    -
       title: 'Words & Birds'
       image:
-        - file://PEppHoOLTZJjryhf
+        - 'file://PEppHoOLTZJjryhf'
       linked: none
-      linked_project: [ ]
-      linked_url: ""
-    - 
-      title: Marketing Websites
+      linked_project: []
+      linked_url: ''
+    -
+      title: 'Marketing Websites'
       image:
-        - file://VznVHaNKBtB4Rva2
+        - 'file://VznVHaNKBtB4Rva2'
       linked: Project
-      linked_project: [ ]
-      linked_url: ""
-- 
+      linked_project: []
+      linked_url: ''
+-
   period: 2008-2024
   img:
-    - file://0FqBRlY2yiOfrBYZ
-  title: + side projects and freelance
+    - 'file://0FqBRlY2yiOfrBYZ'
+  title: '+ side projects and freelance'
   employer: ldaniel.eu
   text: 'freelance graphic & web designer, branding & identity, front-end design, visualisations'
-  url: http://ldaniel.eu/
-  projects: [ ]
-- 
-  period: ""
-  img: [ ]
-  title: ""
-  employer: ""
-  text: ""
-  url: ""
-  projects: [ ]
+  url: 'http://ldaniel.eu/'
+  projects: []
+-
+  period: ''
+  img: []
+  title: ''
+  employer: ''
+  text: ''
+  url: ''
+  projects: []
 
 ----
 
@@ -270,64 +265,54 @@ Cv-graph: - file://HdeDn48M5mAOe5um
 
 Education:
 
-- 
-  period: "2015"
-  img: [ ]
-  title: Graphic Design Summer School
-  employer: ""
-  text: >
-    Central Saint Martin’s –University
-    of the Arts London
-  url: ""
-  projects: [ ]
-- 
-  period: "2014"
-  img: [ ]
-  title: Gamification Certificate
-  employer: ""
-  text: >
-    Online course by University of
-    Pennsylvania
-  url: ""
-  projects: [ ]
-- 
+-
+  period: '2015'
+  img: []
+  title: 'Graphic Design Summer School'
+  employer: ''
+  text: 'Central Saint Martin’s –University of the Arts London'
+  url: ''
+  projects: []
+-
+  period: '2014'
+  img: []
+  title: 'Gamification Certificate'
+  employer: ''
+  text: 'Online course by University of Pennsylvania'
+  url: ''
+  projects: []
+-
   period: 2007-2011
-  img: [ ]
-  title: >
-    Dual Master’s Degree in Architecture
-    and Urbanism
-  employer: ""
-  text: >
-    Faculty of Architecture, TU Delft
-    graduation project ‘I solemnly pledge
-    to public space’
-  url: >
-    architecture/i-solemnly-pledge-to-public-space
-  projects: [ ]
-- 
-  period: "2008"
-  img: [ ]
+  img: []
+  title: 'Dual Master’s Degree in Architecture and Urbanism'
+  employer: ''
+  text: 'Faculty of Architecture, TU Delft graduation project ‘I solemnly pledge to public space’'
+  url: architecture/i-solemnly-pledge-to-public-space
+  projects: []
+-
+  period: '2008'
+  img: []
   title: 'Study Abroad - Architecture'
-  employer: ""
-  text: South Bank University, London, UK
-  url: ""
-  projects: [ ]
-- 
+  employer: ''
+  text: 'South Bank University, London, UK'
+  url: ''
+  projects: []
+-
   period: 2004-2007
-  img: [ ]
-  title: Bachelor’s Degree
-  employer: ""
-  text: Faculty of Architecture, TU Delft
-  url: ""
-  projects: [ ]
-- 
+  img: []
+  title: 'Bachelor’s Degree'
+  employer: ''
+  text: 'Faculty of Architecture, TU Delft'
+  url: ''
+  projects: []
+-
   period: 1998-2004
-  img: [ ]
-  title: VWO diploma (gymnasium)
-  employer: ""
-  text: Vossius Gymnasium, Amsterdam
-  url: ""
-  projects: [ ]
+  img: []
+  title: 'VWO diploma (gymnasium)'
+  employer: ''
+  text: 'Vossius Gymnasium, Amsterdam'
+  url: ''
+  projects: []
 
 ----
 
@@ -423,116 +408,91 @@ Languages:
 
 Skills:
 
-- 
+-
   period: visual
-  img: [ ]
-  title: ""
-  employer: ""
-  text: >
-    Sketch, Adobe Illustrator, Photoshop,
-    Indesign, Premiere, Fireworks, Invision,
-    Framer.js
-  url: ""
-  projects: [ ]
-- 
+  img: []
+  title: ''
+  employer: ''
+  text: 'Sketch, Adobe Illustrator, Photoshop, Indesign, Premiere, Fireworks, Invision, Framer.js'
+  url: ''
+  projects: []
+-
   period: code
-  img: [ ]
-  title: ""
-  employer: ""
-  text: >
-    HTML(5), CSS(3), LESS/SASS, Javascript/
-    jQuery, gulp, PHP, Flash/Actionscript,
-    Git
-  url: ""
-  projects: [ ]
-- 
+  img: []
+  title: ''
+  employer: ''
+  text: 'HTML(5), CSS(3), LESS/SASS, Javascript/ jQuery, gulp, PHP, Flash/Actionscript, Git'
+  url: ''
+  projects: []
+-
   period: product
-  img: [ ]
-  title: ""
-  employer: ""
-  text: >
-    design thinking, brainstorming, brand
-    strategy, product management
-  url: ""
-  projects: [ ]
-- 
+  img: []
+  title: ''
+  employer: ''
+  text: 'design thinking, brainstorming, brand strategy, product management'
+  url: ''
+  projects: []
+-
   period: 3D
-  img: [ ]
-  title: ""
-  employer: ""
-  text: >
-    Rhino, Maya, 3Ds Max, Sketchup,
-    Pepakura, Vray, mental ray
-  url: ""
-  projects: [ ]
-- 
+  img: []
+  title: ''
+  employer: ''
+  text: 'Rhino, Maya, 3Ds Max, Sketchup, Pepakura, Vray, mental ray'
+  url: ''
+  projects: []
+-
   period: CAD
-  img: [ ]
-  title: ""
-  employer: ""
-  text: >
-    AutoCAD, Autodesk Revit (basic),
-    Vectorworks (basic)
-  url: ""
-  projects: [ ]
+  img: []
+  title: ''
+  employer: ''
+  text: 'AutoCAD, Autodesk Revit (basic), Vectorworks (basic)'
+  url: ''
+  projects: []
 
 ----
 
 Interests:
 
-- 
+-
   period: design
-  img: [ ]
+  img: []
   title: "Digital design as a responsive, context-sensitive solution that suits user's needs."
-  employer: ""
-  text: >
-    The main passion in my work lies in the
-    visual and graphic design; I deeply care
-    about how aspects like layout,
-    legibility, colours, typography and
-    contrast work together to form a well
-    designed environment, whether that’s
-    in a virtual 3D environment, a voice
-    operated interface, a web game on a
-    10” tablet or in print. The fluency
-    with creative software as well as
-    front-end programming languages (html,
-    css, javascript) helps me to indeed
-    realise this consistency of design.
-  url: ""
-  projects: [ ]
-- 
-  period: visual vs code
-  img: [ ]
+  employer: ''
+  text: 'The main passion in my work lies in the visual and graphic design; I deeply care about how aspects like layout, legibility, colours, typography and contrast work together to form a well designed environment, whether that’s in a virtual 3D environment, a voice operated interface, a web game on a 10” tablet or in print. The fluency with creative software as well as front-end programming languages (html, css, javascript) helps me to indeed realise this consistency of design.'
+  url: ''
+  projects: []
+-
+  period: 'visual vs code'
+  img: []
   title: 'Code is the grain and material of the web & app world'
-  employer: ""
-  text: "I believe that working in digital design means an inherent link between visual/interaction design and the code that makes this happen — much like a carpenter's knowledge & control of wood type and behaviour. Design < > code"
-  url: ""
-  projects: [ ]
-- 
+  employer: ''
+  text: "I believe that working in digital design means an inherent link between visual/interaction design and the code that makes this happen —\_much like a carpenter's knowledge & control of wood type and behaviour. Design < > code"
+  url: ''
+  projects: []
+-
   period: responsive
-  img: [ ]
-  title: Orchestration of dynamic elements
-  employer: ""
-  text: "Designing for the web and mobile apps can no longer be seen as an exercise on a fixed canvas where one lays out objects. Instead, it is an orchestration of dynamic elements, that can have different states & behaviours. Responsive design is a key tool in this orchestration — I've never designed a project without it."
-  url: ""
-  projects: [ ]
-- 
-  period: architectural vs graphic
-  img: [ ]
+  img: []
+  title: 'Orchestration of dynamic elements'
+  employer: ''
+  text: "Designing for the web and mobile apps can no longer be seen as an exercise on a fixed canvas where one lays out objects. Instead, it is an orchestration of dynamic elements, that can have different states & behaviours. Responsive design is a key tool in this orchestration —\_I've never designed a project without it."
+  url: ''
+  projects: []
+-
+  period: 'architectural vs graphic'
+  img: []
   title: 'Shaping the world we experience & interact with'
-  employer: ""
+  employer: ''
   text: 'I believe the values and considerations that are concerned with visual design are just as present in architecture: colour, proportions, materials, tactility, usability, and the continuous process of revision in search for true quality.'
-  url: ""
-  projects: [ ]
-- 
+  url: ''
+  projects: []
+-
   period: other
-  img: [ ]
-  title: Keep exploring
-  employer: ""
+  img: []
+  title: 'Keep exploring'
+  employer: ''
   text: 'Outside of this design spectrum I occupy myself with social innovation, infographics & visualisation, travelling, coffee and making music.'
-  url: ""
-  projects: [ ]
+  url: ''
+  projects: []
 
 ----
 

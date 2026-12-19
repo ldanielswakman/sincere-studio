@@ -1,88 +1,88 @@
 title: Site
 
 tabs:
-	# Main tab
-	main:
-		label: Pages & Menus
-		columns:
+  # Main tab
+  main:
+    label: Pages & Menus
+    columns:
 
-			projects:
-				width: 1/2
-				sections:
-					projects:
+      projects:
+        width: 1/2
+        sections:
+          projects:
             extends: fields/project-tiles
 
-			pages:
-				width: 1/2
-				sections:
-					listed:
-						headline: Menu Pages
-						type: pages
-						layout: list
-						status: listed
-						image:
-							back: white
-							query: icon
-					unlisted:
-						headline: Other Pages
-						type: pages
-						layout: list
-						status: unlisted
-						image:
-							back: white
-							query: icon
-					draft:
-						headline: Draft Pages
-						type: pages
-						layout: list
-						status: draft
-						create: 
-							- default
-							- projects
-							- cv
-							- articles
-						image:
-							back: white
-							query: icon
+      pages:
+        width: 1/2
+        sections:
+          listed:
+            headline: Menu Pages
+            type: pages
+            layout: list
+            status: listed
+            image:
+              back: white
+              query: icon
+          unlisted:
+            headline: Other Pages
+            type: pages
+            layout: list
+            status: unlisted
+            image:
+              back: white
+              query: icon
+          draft:
+            headline: Draft Pages
+            type: pages
+            layout: list
+            status: draft
+            create: 
+              - default
+              - projects
+              - cv
+              - articles
+            image:
+              back: white
+              query: icon
 
-	options:
-		label: Site options
-		type: tab
-		fields:
-						
-			title_prefix:
-				label: Page title prefix
-				type: text
-				default: §
-				help: Appears as the page title
+  options:
+    label: Site options
+    type: tab
+    fields:
+            
+      title_prefix:
+        label: Page title prefix
+        type: text
+        default: §
+        help: Appears as the page title
 
-			seoTitle:
-				label: Default SEO title
-				type: text
-				icon: title
-				help: Used as the homepage title in search results and when shared. Leave empty to use the site title.
-				
-			description:
-				type: textarea
-				label: Description
-				buttons: false
-				
-			meta_image:
-				type: files
-				label: Meta Image
-				multiple: false
+      seoTitle:
+        label: Default SEO title
+        type: text
+        icon: title
+        help: Used as the homepage title in search results and when shared. Leave empty to use the site title.
+        
+      description:
+        type: textarea
+        label: Description
+        buttons: false
+        
+      meta_image:
+        type: files
+        label: Meta Image
+        multiple: false
 
-			author:
-				type: text
-				label: Author
+      author:
+        type: text
+        label: Author
 
-			keywords:
-				type: tags
-				label: Keywords
-				
-	files:
-		label: Files
-		sections:
-			uploaded_files:
-				type: files
-				label: Files uploaded to this page
+      keywords:
+        type: tags
+        label: Keywords
+        
+  files:
+    label: Files
+    sections:
+      uploaded_files:
+        type: files
+        label: Files uploaded to this page

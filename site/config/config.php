@@ -14,7 +14,8 @@ of the system, please check out http://getkirby.com/docs/advanced/options
 
 // revert these when moving to production
 // c::set('cache', false);
-c::set('debug', true);
+// Only show detailed errors on localhost, never on the live site
+c::set('debug', strpos($_SERVER['HTTP_HOST'] ?? '', 'localhost') !== false);
 
 c::set('thumbs.presets', [
   'default' => ['quality' => 100]
@@ -36,6 +37,13 @@ c::set('routes', [
     'method' => 'POST',
     'action'  => function() {
 
+      // The form always sends these fields; Uniform can't handle missing ones
+      foreach (['message', 'email', 'name', 'source'] as $field) {
+        if (!is_string(kirby()->request()->body()->get($field))) {
+          return response::json(['success' => false, 'errors' => [$field => ['This field is missing']], 'code' => 400]);
+        }
+      }
+
       $form = new \Uniform\Form([
         'message' => [
           'rules' => ['required'],
@@ -50,9 +58,14 @@ c::set('routes', [
       ]);
 
       // Perform validation and execute guards.
-      $form->withoutFlashing()
-        ->withoutRedirect()
-        ->guard();
+      try {
+        $form->withoutFlashing()
+          ->withoutRedirect()
+          ->guard();
+      } catch (\Jevets\Kirby\Exceptions\TokenMismatchException $e) {
+        // Only thrown in debug mode, otherwise Uniform adds a form error itself
+        return response::json(['success' => false, 'errors' => ['csrf_token' => ['Your session timed out. Please reload the page and try again.']], 'code' => 403]);
+      }
 
       $code = 200;
 
