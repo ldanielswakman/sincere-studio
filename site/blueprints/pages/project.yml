@@ -101,7 +101,7 @@ columns:
             query: 
               fetch: site.find('projects').children.pluck("tags", ",", true)
               text: "{{ arrayItem.value }}"
-              value: "{{ arrayItem.value.slug }}"
+              value: "{{ arrayItem.value }}"
           team:
             label: Team
             type: structure

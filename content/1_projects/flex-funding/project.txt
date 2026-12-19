@@ -22,7 +22,7 @@ Intro: A crowdlending platform with the ambition of a disruptor and the look of 
 
 ----
 
-Tags: web-design, identity, product-design, front-end, ux
+Tags: web design, identity, product design, front-end, ux
 
 ----
 

@@ -14,10 +14,27 @@
       $subtitle = '';
     }
 
+    // Group tags by slug, so every spelling of a tag shares one URL and one count
+    $tagLabels = [];
+    $tagProjects = [];
+    foreach($projects as $project) {
+      foreach($project->tags()->split() as $tag) {
+        $slug = Str::slug($tag);
+        $tagLabels[$slug][$tag] = ($tagLabels[$slug][$tag] ?? 0) + 1;
+        $tagProjects[$slug][$project->id()] = true;
+      }
+    }
+    // Label each tag with its most used spelling
+    $tagLabels = array_map(fn($spellings) => array_search(max($spellings), $spellings), $tagLabels);
+    $tagCounts = array_map('count', $tagProjects);
+    arsort($tagCounts);
+
+    $activeTag = null;
     if($tag = param('tag')) {
-      $filteredProjects = $projects->filterBy('tags', urldecode($tag), ',');
+      $activeTag = Str::slug(urldecode($tag));
+      $filteredProjects = $projects->filter(fn($project) => isset($tagProjects[$activeTag][$project->id()]));
       $subtitle = '';
-      $list_title = '<a href="' . $page->url() . '" class="u-floatright">&times;</a><span class="u-op30">projects tagged</span> ' . urldecode($tag) . '';
+      $list_title = '<a href="' . $page->url() . '" class="u-floatright">&times;</a><span class="u-op30">projects tagged</span> ' . esc($tagLabels[$activeTag] ?? urldecode($tag));
     }
 
     if ($featuredProjects->count() == 0) {
@@ -59,25 +76,12 @@
         <div class="col-xs-12 u-mt3">
 
         <?php
-        // Iterate over projects to collect tag counts
-        $tagCounts = [];
-        foreach($projects->pluck('tags', ', ', true) as $tag) {
-            $decodedTag = urldecode($tag);
-            $count = $projects->filterBy('tags', $tag, ',')->count();
-            if ($count > 0) {
-                // Store tag and count in the associative array
-                $tagCounts[$decodedTag] = $count;
-            }
-        }
-        arsort($tagCounts);
-
-        // Iterate over the sorted tag counts array to output tags
-        foreach ($tagCounts as $tag => $count) :
-            $decodedTag = urldecode($tag ?? '');
-            $isActive = ($decodedTag === urldecode(param('tag') ?? ''));
+        // Output tags, most used first
+        foreach ($tagCounts as $slug => $count) :
+            $isActive = ((string)$slug === $activeTag);
         ?>
-            <a href="<?= url($page->url(), ['params' => ['tag' => urlencode($tag)]]) ?>" class="<?= $isActive ? 'c-blue' : 'c-grey' ?>" style="margin-right: 0.5rem; white-space: nowrap;">
-                <?= $tag ?><sup class="u-op30"><?= $count ?></sup>
+            <a href="<?= url($page->url(), ['params' => ['tag' => $slug]]) ?>" class="<?= $isActive ? 'c-blue' : 'c-grey' ?>" style="margin-right: 0.5rem; white-space: nowrap;">
+                <?= esc($tagLabels[$slug]) ?><sup class="u-op30"><?= $count ?></sup>
             </a>
         <?php endforeach?>
 
@@ -112,7 +116,7 @@
           </div>
           <div class="col-xs-12 col-sm-3 u-mb05 u-text-1x u-hide-on-mobile">
             <?php foreach($project->tags()->split() as $key => $tag) : ?>
-              <a href="<?= $page->url() . '/tag:' . $tag ?>" class="c-grey">
+              <a href="<?= $page->url() . '/tag:' . Str::slug($tag) ?>" class="c-grey">
                 <?= $tag ?></a><?php if($key+1 !== count($project->tags()->split()) ) { echo ','; } ?>
             <?php endforeach ?>
           </div>

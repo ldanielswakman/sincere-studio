@@ -42,7 +42,9 @@ if($page->featuredimage()->isNotEmpty()) {
 
 <!-- Performance/SEO -->
 <link rel="canonical" href="<?= $page->url() ?>">
-<?php if ($page->noindex()->toBool()): ?>
+<?php if (param('tag')): ?>
+<meta name="robots" content="noindex, follow">
+<?php elseif ($page->noindex()->toBool()): ?>
 <meta name="robots" content="noindex">
 <?php endif ?>
 <meta name="referrer" content="no-referrer-when-downgrade">
